@@ -39,9 +39,12 @@ body.mobile .layout{max-width:640px;display:flex;flex-direction:column;padding:0
 /* v3.3.0: lexical hints, theme-aware and non-scoring. */
 .pos-tag{display:inline-block;margin-left:.55em;padding:.08em .4em;border-radius:6px;font-size:.55em;line-height:1.6;vertical-align:middle;color:var(--teal);background:var(--soft);font-weight:600;max-width:100%;overflow-wrap:anywhere}
 /* v3.5.0: persistent initial-letter switch, directly above the input. */
-.initial-hint-row{display:flex;justify-content:flex-start;align-items:center;flex-wrap:wrap;gap:6px 10px;margin:6px 0 4px;text-align:left;width:100%}
-.initial-hint-row button{min-height:36px;padding:4px 8px;font-size:13px;background:transparent;color:var(--muted);border-color:transparent;text-align:left}.initial-hint-row button:hover{background:var(--soft);color:var(--text)}.initial-hint-value{font-weight:650;color:var(--blue);overflow-wrap:anywhere}.initial-hint-value[hidden]{display:none}
-@media(max-width:760px){.initial-hint-row button{min-height:44px}}
+.initial-hint-row{display:flex;justify-content:flex-start;align-items:center;flex-wrap:wrap;gap:2px 8px;margin:3px 0 4px;text-align:left;width:100%;font-size:12px;line-height:1.5;font-weight:400;color:var(--muted)}
+.initial-hint-row #initialHintToggle{min-height:24px;padding:2px 0;font:inherit;font-weight:400;color:var(--muted);background:transparent;border:0;border-radius:0;box-shadow:none;text-align:left}
+.initial-hint-row #initialHintToggle:hover{background:transparent;color:var(--muted);text-decoration:underline}
+.initial-hint-row .initial-hint-value{font:inherit;font-weight:400;color:var(--muted);overflow-wrap:anywhere}
+.initial-hint-value[hidden]{display:none}
+@media(max-width:760px){.initial-hint-row #initialHintToggle{min-height:30px}}
 
 /* v3.4.0 — persistent navigation and keyboard guide */
 :root{--studio-header-height:80px;--studio-keybar-height:0px}
